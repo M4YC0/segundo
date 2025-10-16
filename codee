@@ -1,0 +1,7 @@
+try:
+  nome = input("seu nome: ").strip().title()
+  temperatura_celsius = int(input("sua temperatura em celsius: "))
+  temperatura_fahrenheit = (temperatura_celsius * 9/5) + 32
+  str(print(f"{nome}, {temperatura_celsius}°C equivalem a {temperatura_fahrenheit}°F"))
+except ValueError:
+  str(input("error"))
